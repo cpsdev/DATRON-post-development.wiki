@@ -1,5 +1,5 @@
 # Develop DATRON Posts for Autodesk HSM
 we support two different controls:
-[NEXT](NEXT SimPL Post)
+[NEXT](NEXT_SimPL_Post)
 
 
