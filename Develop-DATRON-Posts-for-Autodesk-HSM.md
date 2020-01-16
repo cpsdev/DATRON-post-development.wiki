@@ -1,5 +1,4 @@
-# Develop DATRON Posts for Autodesk HSM
-we support two different controls:
+We support two different controls:
 
 The new Generation Control [NEXT](NEXT_SimPL_Post)
 
