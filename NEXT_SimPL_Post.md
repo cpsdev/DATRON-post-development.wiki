@@ -28,7 +28,8 @@ this results in:
 ## Insert subprograms
 But if you want to work with heavy subprograms there is a slicker way that keeps your main program slim. Program a simpl "sub program" as you do it in your normal text editor. The post automatic create the program call in the Main program.
 
-```program ManualSubprogram
+```
+program ManualSubprogram
 # insert tool correction 
 PathOffset = surfaceOffset    
 PathCorrection mode=PathCorrectionMode.Left 
